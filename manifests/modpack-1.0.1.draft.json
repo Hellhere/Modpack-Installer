@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "nini",
+  "displayName": "Modpack Installer",
+  "releaseVersion": "1.0.1",
+  "minecraftVersion": "26.3",
+  "loader": "fabric",
+  "loaderVersions": [
+    "0.20.1"
+  ],
+  "minimumInstallerVersion": "1.0.0",
+  "releaseNotes": "Default client collection, including All-in-One VeinMiner & TreeFelle.",
+  "releasedAt": "2026-11-29T05:00:00Z",
+  "mods": [
+    {
+      "id": "better_deco",
+      "version": "2.0.6",
+      "filename": "better_deco-fabric-26.3-2.0.6.jar",
+      "url": "https://cdn.modrinth.com/data/Sy1IDiHR/versions/8JlU0vvj/better_deco-fabric-26.3-2.0.6.jar",
+      "size": 2673289,
+      "sha512": "1f056074ed46a2ba2d398696beebf9a98aa7af9e6a56c6a12aa1a93bb937e09886cba9bc0bae5e8a264e0bfceafbe9177f111e1755d758bca3472b6bc1e5fc49",
+      "dependencies": [
+        "fabric-api",
+        "craftcorelib"
+      ]
+    },
+    {
+      "id": "craftcorelib",
+      "version": "1.1.1",
+      "filename": "craftcorelib-fabric-26.3-1.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/dLT41D5r/versions/pXaTxD7s/craftcorelib-fabric-26.3-1.1.1.jar",
+      "size": 306128,
+      "sha512": "84ca5935ea9a95b2f6f4bd9a45f322e47294fc41a954a56deda22b8f83666e8fe11697515fa2b72bafbb6041a6b5be481ede4a84cdae5fb8b602fdff609af56e",
+      "dependencies": [
+        "fabric-api"
+      ]
+    },
+    {
+      "id": "decorationx_christmas",
+      "version": "1.2.0",
+      "filename": "decorationx_christmas-1.2.0+fabric-26.3.jar",
+      "url": "https://cdn.modrinth.com/data/7COzXwtc/versions/x4Ae7Pw7/decorationx_christmas-1.2.0%2Bfabric-26.3.jar",
+      "size": 4684818,
+      "sha512": "5c2dab81459611975cb7d14339aa492f8e6c9cf61db104911663c63c55a18a7cbe75c411f0dc5ae743a431980ea827add910d7d795fbe1fb70243a28f85bd115",
+      "dependencies": [
+        "fabric-api"
+      ]
+    },
+    {
+      "id": "fabric-api",
+      "version": "0.166.2+26.3",
+      "filename": "fabric-api-0.166.2+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Zns5SSRA/fabric-api-0.166.2%2B26.3.jar",
+      "size": 1797523,
+      "sha512": "fb686a9fa923248328107a12498229d6951e316257f18b7d0e4cbd6885ba447ed50a44076a8a5ba47cfe2043b329db3587ab000aeab1face26b2587a5d4ba6b5",
+      "dependencies": []
+    },
+    {
+      "id": "lambdynlights",
+      "version": "4.13.0+26.3",
+      "filename": "lambdynamiclights-4.13.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/rylKnJ4M/lambdynamiclights-4.13.0%2B26.3.jar",
+      "size": 1345715,
+      "sha512": "67c37ca7d619bd7f2b0dc02217070c20e34fb3bb3363d4e23f5ef9ca90b1b58adb223fab73639a3499d366497316f1eb297d2759f3ffb976467b4759f784619d",
+      "dependencies": [
+        "fabric-api"
+      ]
+    },
+    {
+      "id": "pfm",
+      "version": "1.5.1",
+      "filename": "paladin-furniture-mod-1.5.1-fabric-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/SISz7Qd3/versions/k8TeTGpa/paladin-furniture-mod-1.5.1-fabric-mc26.3.jar",
+      "size": 6768580,
+      "sha512": "75a386e44ab5a6751f789eecdcc0125d216b30328d3c273f797f09a3e57797e7e6652dd8071b91b282c8d569d1ddca5f454b2896260ec5f2eb18db7d3ca92ddc",
+      "dependencies": [
+        "fabric-api"
+      ]
+    },
+    {
+      "id": "skinlayers3d",
+      "version": "1.11.4",
+      "filename": "skinlayers3d-fabric-1.11.4-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/gjM2TO0L/skinlayers3d-fabric-1.11.4-mc26.3.jar",
+      "size": 1892299,
+      "sha512": "1a93ba9f726f8053e111abbe225f67b85e74bdfb78955711218ef103e670bc2c0f011f5911bf725686b79a1b85cecbb1ba733bf1b2eaa2856e53c4f842680627",
+      "dependencies": [
+        "fabric-api"
+      ]
+    },
+    {
+      "id": "xaerominimap",
+      "version": "26.6.2",
+      "filename": "xaerominimap-fabric-26.3-26.6.2.jar",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/MfxfgXaO/xaerominimap-fabric-26.3-26.6.2.jar",
+      "size": 2233189,
+      "sha512": "edf57b80cfe0e0fe229728a6babc3b25c364c07a0406bcdb3a21f73fc225b98954c68ff456c7b1af3182c48512f29d47238ddc501dbfd5eaca0a4609fddcc280",
+      "dependencies": [
+        "fabric-api"
+      ]
+    },
+    {
+      "id": "xaeroworldmap",
+      "version": "1.47.2",
+      "filename": "xaeroworldmap-fabric-26.3-1.47.2.jar",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/VM8lNSSM/xaeroworldmap-fabric-26.3-1.47.2.jar",
+      "size": 1488669,
+      "sha512": "cac3c0fb3121ddebc7f073571dcbce5f1811ca001ea94ef03c1da667e8a3413144f570c4b593f632358eff98fa138631ed7907fd1bd5da7d43c037ea782125fb",
+      "dependencies": [
+        "fabric-api"
+      ]
+    },
+    {
+      "id": "all-in-one-veinminer",
+      "version": "1.1.9",
+      "filename": "All-in-One-VeinMiner-TreeFelle-1.1.9.jar",
+      "url": "https://cdn.modrinth.com/data/nUay74Bn/versions/dusdi6U3/All-in-One-VeinMiner-TreeFelle-1.1.9.jar",
+      "size": 174496,
+      "sha512": "b43981ea557ae038b41e4f69bd5fd5d7b7e4c71c9f0626064a18b1ff33d60793c93e45558a0b91357db3c2f6cf9b478d88c1de4ce7c4ef699292427488d3722f",
+      "dependencies": [
+        "fabric-api"
+      ]
+    }
+  ],
+  "obsoleteMods": []
+}

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../manifests/modpack-default.signed.json" LogicalName="Modpack.DefaultManifest" />
+    <EmbeddedResource Include="../../manifests/modpack-default.public.pem" LogicalName="Modpack.DefaultPublicKey" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>../../assets/ModStack.ico</ApplicationIcon>
+    <AssemblyName>ModpackInstaller</AssemblyName>
+    <Product>Modpack Installer</Product>
+    <AssemblyTitle>Modpack Installer</AssemblyTitle>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Shared/Shared.csproj" />
+    <Compile Include="../DesktopStyle.cs" Link="DesktopStyle.cs" />
+    <Resource Include="../../assets/ModStack.ico" Link="ModStack.ico" />
+  </ItemGroup>
+</Project>

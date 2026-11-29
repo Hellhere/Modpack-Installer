@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/Shared/Shared.csproj" />
+  <Project Path="src/Installer/Installer.csproj" />
+  <Project Path="src/Administrator/Administrator.csproj" />
+  <Project Path="tests/Shared.Tests.csproj" />
+</Solution>

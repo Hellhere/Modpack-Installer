@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Company Condition="'$(Company)' == ''">Eclipse Software</Company>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
